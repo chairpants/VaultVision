@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-01T07:45:57Z",
+ "changedAt": "2026-12-03T18:51:57Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 23,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 7,
   "pendingEpisodes": 0,
   "deadShows": 18
  },
@@ -220,7 +220,57 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "Power_Rangers_Fox_Kids_WOC_1994-09-13_to_26": {
+    "status": "DARK",
+    "shows": [
+     "FoxKids"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "judging-amy-complete-series": {
+    "status": "GONE",
+    "shows": [
+     "JudgingAmy"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "mighty-morphin-power-rangers-season-1": {
+    "status": "DARK",
+    "shows": [
+     "PowerRangers"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "mighty-morphin-power-rangers-season-2": {
+    "status": "DARK",
+    "shows": [
+     "PowerRangers"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "mighty-morphin-power-rangers-season-3": {
+    "status": "DARK",
+    "shows": [
+     "PowerRangers"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "power-rangers-turbo_20220925": {
+    "status": "DARK",
+    "shows": [
+     "PowerRangers"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   },
+   "power-rangers-zeo": {
+    "status": "DARK",
+    "shows": [
+     "PowerRangers"
+    ],
+    "firstSeen": "2026-12-03T18:51:57Z"
+   }
+  },
   "episodes": {}
  }
 }
