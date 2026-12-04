@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-03T18:51:57Z",
+ "changedAt": "2026-12-04T14:02:56Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 23,
+  "deadItems": 29,
   "deadEpisodes": 3,
-  "pendingItems": 7,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
   "deadShows": 18
  },
@@ -37,6 +37,13 @@
     "MonsterRancher"
    ],
    "since": "2026-11-17"
+  },
+  "Power_Rangers_Fox_Kids_WOC_1994-09-13_to_26": {
+   "status": "DARK",
+   "shows": [
+    "FoxKids"
+   ],
+   "since": "2026-12-03"
   },
   "animaniacs-1993-1998-movie_202601": {
    "status": "DARK",
@@ -115,12 +122,47 @@
    ],
    "since": "2026-11-12"
   },
+  "mighty-morphin-power-rangers-season-1": {
+   "status": "DARK",
+   "shows": [
+    "PowerRangers"
+   ],
+   "since": "2026-12-03"
+  },
+  "mighty-morphin-power-rangers-season-2": {
+   "status": "DARK",
+   "shows": [
+    "PowerRangers"
+   ],
+   "since": "2026-12-03"
+  },
+  "mighty-morphin-power-rangers-season-3": {
+   "status": "DARK",
+   "shows": [
+    "PowerRangers"
+   ],
+   "since": "2026-12-03"
+  },
   "monster-rancher-s-02-e-18-magic-stone-mayhem": {
    "status": "DARK",
    "shows": [
     "MonsterRancher"
    ],
    "since": "2026-11-26"
+  },
+  "power-rangers-turbo_20220925": {
+   "status": "DARK",
+   "shows": [
+    "PowerRangers"
+   ],
+   "since": "2026-12-03"
+  },
+  "power-rangers-zeo": {
+   "status": "DARK",
+   "shows": [
+    "PowerRangers"
+   ],
+   "since": "2026-12-03"
   },
   "reservoir-dogs-1992_202608": {
    "status": "GATED",
@@ -220,57 +262,7 @@
   }
  },
  "pending": {
-  "items": {
-   "Power_Rangers_Fox_Kids_WOC_1994-09-13_to_26": {
-    "status": "DARK",
-    "shows": [
-     "FoxKids"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "judging-amy-complete-series": {
-    "status": "GONE",
-    "shows": [
-     "JudgingAmy"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "mighty-morphin-power-rangers-season-1": {
-    "status": "DARK",
-    "shows": [
-     "PowerRangers"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "mighty-morphin-power-rangers-season-2": {
-    "status": "DARK",
-    "shows": [
-     "PowerRangers"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "mighty-morphin-power-rangers-season-3": {
-    "status": "DARK",
-    "shows": [
-     "PowerRangers"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "power-rangers-turbo_20220925": {
-    "status": "DARK",
-    "shows": [
-     "PowerRangers"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   },
-   "power-rangers-zeo": {
-    "status": "DARK",
-    "shows": [
-     "PowerRangers"
-    ],
-    "firstSeen": "2026-12-03T18:51:57Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
