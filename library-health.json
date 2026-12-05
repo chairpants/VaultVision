@@ -1,17 +1,18 @@
 {
  "version": 1,
- "changedAt": "2026-12-04T23:55:52Z",
+ "changedAt": "2026-12-05T14:21:37Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 29,
+  "deadItems": 30,
   "deadEpisodes": 3,
-  "pendingItems": 1,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 18
+  "deadShows": 19
  },
  "deadShows": [
   "Animaniacs",
+  "BluesClues",
   "BubblegumCrisistheSeriesDualAudioHD",
   "CommonSideEffects",
   "DrewCareyShow",
@@ -51,6 +52,13 @@
     "Animaniacs"
    ],
    "since": "2026-11-16"
+  },
+  "blues-clues-s-03-e-59-blues-big-musical-movie": {
+   "status": "DARK",
+   "shows": [
+    "BluesClues"
+   ],
+   "since": "2026-12-04"
   },
   "dragon-ball-HD-remastered-2022": {
    "status": "GATED",
@@ -262,15 +270,7 @@
   }
  },
  "pending": {
-  "items": {
-   "blues-clues-s-03-e-59-blues-big-musical-movie": {
-    "status": "DARK",
-    "shows": [
-     "BluesClues"
-    ],
-    "firstSeen": "2026-12-04T23:55:52Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
