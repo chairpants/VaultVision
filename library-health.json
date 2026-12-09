@@ -1,14 +1,14 @@
 {
  "version": 1,
- "changedAt": "2026-12-09T02:36:36Z",
+ "changedAt": "2026-12-09T18:57:53Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 30,
+  "deadItems": 34,
   "deadEpisodes": 3,
-  "pendingItems": 4,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 19
+  "deadShows": 22
  },
  "deadShows": [
   "Animaniacs",
@@ -22,12 +22,15 @@
   "GilligansIsland",
   "LippytheLionandHardyHarHar",
   "LodossWarSeriesEnglishDub",
+  "MacGyver",
   "MartyStouffersWildAmerica",
   "MaryTylerMooreShow",
   "MonsterRancher",
   "OBrotherWhereArtThou",
   "ReservoirDogs",
+  "TeenageMutantNinjaTurtles",
   "TinyToonAdventures",
+  "TwinPeaks",
   "WallyGator",
   "WhatILikeAboutYou"
  ],
@@ -123,6 +126,13 @@
    ],
    "since": "2026-11-12"
   },
+  "macgyver-collection-1985--to-1994": {
+   "status": "DARK",
+   "shows": [
+    "MacGyver"
+   ],
+   "since": "2026-12-09"
+  },
   "marty-stouffers-wild-america-s1-s12": {
    "status": "DARK",
    "shows": [
@@ -186,6 +196,20 @@
    ],
    "since": "2026-11-12"
   },
+  "season-2-episode-8-drive-with-a-dead-girl": {
+   "status": "DARK",
+   "shows": [
+    "TwinPeaks"
+   ],
+   "since": "2026-12-09"
+  },
+  "spongebob-squarepants_20250716": {
+   "status": "DARK",
+   "shows": [
+    "SpongeBobSquarePants"
+   ],
+   "since": "2026-12-09"
+  },
   "the-drew-carey-show-complete-series": {
    "status": "DARK",
    "shows": [
@@ -220,6 +244,13 @@
     "TinyToonAdventures"
    ],
    "since": "2026-11-16"
+  },
+  "tmnt-2003_202404": {
+   "status": "DARK",
+   "shows": [
+    "TeenageMutantNinjaTurtles"
+   ],
+   "since": "2026-12-09"
   },
   "tmnt2003ai_202409": {
    "status": "DARK",
@@ -270,36 +301,7 @@
   }
  },
  "pending": {
-  "items": {
-   "macgyver-collection-1985--to-1994": {
-    "status": "DARK",
-    "shows": [
-     "MacGyver"
-    ],
-    "firstSeen": "2026-12-09T02:36:36Z"
-   },
-   "season-2-episode-8-drive-with-a-dead-girl": {
-    "status": "DARK",
-    "shows": [
-     "TwinPeaks"
-    ],
-    "firstSeen": "2026-12-09T02:36:36Z"
-   },
-   "spongebob-squarepants_20250716": {
-    "status": "DARK",
-    "shows": [
-     "SpongeBobSquarePants"
-    ],
-    "firstSeen": "2026-12-09T02:36:36Z"
-   },
-   "tmnt-2003_202404": {
-    "status": "DARK",
-    "shows": [
-     "TeenageMutantNinjaTurtles"
-    ],
-    "firstSeen": "2026-12-09T02:36:36Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
