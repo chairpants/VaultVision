@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-05T14:21:37Z",
+ "changedAt": "2026-12-09T02:36:36Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 30,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 4,
   "pendingEpisodes": 0,
   "deadShows": 19
  },
@@ -270,7 +270,36 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "macgyver-collection-1985--to-1994": {
+    "status": "DARK",
+    "shows": [
+     "MacGyver"
+    ],
+    "firstSeen": "2026-12-09T02:36:36Z"
+   },
+   "season-2-episode-8-drive-with-a-dead-girl": {
+    "status": "DARK",
+    "shows": [
+     "TwinPeaks"
+    ],
+    "firstSeen": "2026-12-09T02:36:36Z"
+   },
+   "spongebob-squarepants_20250716": {
+    "status": "DARK",
+    "shows": [
+     "SpongeBobSquarePants"
+    ],
+    "firstSeen": "2026-12-09T02:36:36Z"
+   },
+   "tmnt-2003_202404": {
+    "status": "DARK",
+    "shows": [
+     "TeenageMutantNinjaTurtles"
+    ],
+    "firstSeen": "2026-12-09T02:36:36Z"
+   }
+  },
   "episodes": {}
  }
 }
