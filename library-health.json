@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-09T18:57:53Z",
+ "changedAt": "2026-12-10T20:52:41Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 34,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 2,
   "pendingEpisodes": 0,
   "deadShows": 22
  },
@@ -301,7 +301,22 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "Jem_and_the_Holograms": {
+    "status": "DARK",
+    "shows": [
+     "Jem"
+    ],
+    "firstSeen": "2026-12-10T20:52:41Z"
+   },
+   "super-friends-1973-season-1": {
+    "status": "DARK",
+    "shows": [
+     "SuperFriends"
+    ],
+    "firstSeen": "2026-12-10T20:52:41Z"
+   }
+  },
   "episodes": {}
  }
 }
