@@ -1,14 +1,14 @@
 {
  "version": 1,
- "changedAt": "2026-12-10T20:52:41Z",
+ "changedAt": "2026-12-11T21:59:09Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 34,
+  "deadItems": 36,
   "deadEpisodes": 3,
-  "pendingItems": 2,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 22
+  "deadShows": 24
  },
  "deadShows": [
   "Animaniacs",
@@ -20,6 +20,7 @@
   "EverybodyLovesRaymond",
   "FactsofLife",
   "GilligansIsland",
+  "Jem",
   "LippytheLionandHardyHarHar",
   "LodossWarSeriesEnglishDub",
   "MacGyver",
@@ -28,6 +29,7 @@
   "MonsterRancher",
   "OBrotherWhereArtThou",
   "ReservoirDogs",
+  "SuperFriends",
   "TeenageMutantNinjaTurtles",
   "TinyToonAdventures",
   "TwinPeaks",
@@ -35,6 +37,13 @@
   "WhatILikeAboutYou"
  ],
  "deadItems": {
+  "Jem_and_the_Holograms": {
+   "status": "DARK",
+   "shows": [
+    "Jem"
+   ],
+   "since": "2026-12-10"
+  },
   "MonsterRancherremaster": {
    "status": "DARK",
    "shows": [
@@ -210,6 +219,13 @@
    ],
    "since": "2026-12-09"
   },
+  "super-friends-1973-season-1": {
+   "status": "DARK",
+   "shows": [
+    "SuperFriends"
+   ],
+   "since": "2026-12-10"
+  },
   "the-drew-carey-show-complete-series": {
    "status": "DARK",
    "shows": [
@@ -301,22 +317,7 @@
   }
  },
  "pending": {
-  "items": {
-   "Jem_and_the_Holograms": {
-    "status": "DARK",
-    "shows": [
-     "Jem"
-    ],
-    "firstSeen": "2026-12-10T20:52:41Z"
-   },
-   "super-friends-1973-season-1": {
-    "status": "DARK",
-    "shows": [
-     "SuperFriends"
-    ],
-    "firstSeen": "2026-12-10T20:52:41Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
