@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-11T21:59:09Z",
+ "changedAt": "2026-12-13T19:59:24Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 36,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 2,
   "pendingEpisodes": 0,
   "deadShows": 24
  },
@@ -317,7 +317,27 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "the-village-2004_202606": {
+    "status": "GONE",
+    "shows": [
+     "TheVillage",
+     "Signs",
+     "TheSixthSense",
+     "Unbreakable",
+     "LadyInTheWater",
+     "WideAwake"
+    ],
+    "firstSeen": "2026-12-13T19:59:24Z"
+   },
+   "usa-up-all-night-lovers-lovers": {
+    "status": "GONE",
+    "shows": [
+     "USAUpAllNight"
+    ],
+    "firstSeen": "2026-12-13T19:59:24Z"
+   }
+  },
   "episodes": {}
  }
 }
