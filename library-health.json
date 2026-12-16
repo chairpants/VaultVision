@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-14T22:32:33Z",
+ "changedAt": "2026-12-16T16:00:15Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 36,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 1,
   "pendingEpisodes": 0,
   "deadShows": 24
  },
@@ -317,7 +317,15 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "night-court-1984-tvland-biography-lifetime-network-logos-s2-s9": {
+    "status": "DARK",
+    "shows": [
+     "NightCourt"
+    ],
+    "firstSeen": "2026-12-16T16:00:15Z"
+   }
+  },
   "episodes": {}
  }
 }
