@@ -1,14 +1,14 @@
 {
  "version": 1,
- "changedAt": "2026-12-16T16:00:15Z",
+ "changedAt": "2026-12-16T23:28:26Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 36,
+  "deadItems": 37,
   "deadEpisodes": 3,
-  "pendingItems": 1,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 24
+  "deadShows": 25
  },
  "deadShows": [
   "Animaniacs",
@@ -27,6 +27,7 @@
   "MartyStouffersWildAmerica",
   "MaryTylerMooreShow",
   "MonsterRancher",
+  "NightCourt",
   "OBrotherWhereArtThou",
   "ReservoirDogs",
   "SuperFriends",
@@ -177,6 +178,13 @@
    ],
    "since": "2026-11-26"
   },
+  "night-court-1984-tvland-biography-lifetime-network-logos-s2-s9": {
+   "status": "DARK",
+   "shows": [
+    "NightCourt"
+   ],
+   "since": "2026-12-16"
+  },
   "power-rangers-turbo_20220925": {
    "status": "DARK",
    "shows": [
@@ -317,15 +325,7 @@
   }
  },
  "pending": {
-  "items": {
-   "night-court-1984-tvland-biography-lifetime-network-logos-s2-s9": {
-    "status": "DARK",
-    "shows": [
-     "NightCourt"
-    ],
-    "firstSeen": "2026-12-16T16:00:15Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
