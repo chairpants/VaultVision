@@ -1,14 +1,14 @@
 {
  "version": 1,
- "changedAt": "2026-12-21T13:07:38Z",
+ "changedAt": "2026-12-21T23:36:57Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 37,
+  "deadItems": 38,
   "deadEpisodes": 3,
-  "pendingItems": 1,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 25
+  "deadShows": 26
  },
  "deadShows": [
   "Animaniacs",
@@ -20,6 +20,7 @@
   "EverybodyLovesRaymond",
   "FactsofLife",
   "GilligansIsland",
+  "GoldenGirls",
   "Jem",
   "LippytheLionandHardyHarHar",
   "LodossWarSeriesEnglishDub",
@@ -248,6 +249,13 @@
    ],
    "since": "2026-11-12"
   },
+  "the-golden-girls-complete-series": {
+   "status": "DARK",
+   "shows": [
+    "GoldenGirls"
+   ],
+   "since": "2026-12-21"
+  },
   "the-king-of-queens-complete-series": {
    "status": "DARK",
    "shows": [
@@ -325,15 +333,7 @@
   }
  },
  "pending": {
-  "items": {
-   "the-golden-girls-complete-series": {
-    "status": "DARK",
-    "shows": [
-     "GoldenGirls"
-    ],
-    "firstSeen": "2026-12-21T13:07:38Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
