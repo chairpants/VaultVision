@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-16T23:28:26Z",
+ "changedAt": "2026-12-21T13:07:38Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 37,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 1,
   "pendingEpisodes": 0,
   "deadShows": 25
  },
@@ -325,7 +325,15 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "the-golden-girls-complete-series": {
+    "status": "DARK",
+    "shows": [
+     "GoldenGirls"
+    ],
+    "firstSeen": "2026-12-21T13:07:38Z"
+   }
+  },
   "episodes": {}
  }
 }
