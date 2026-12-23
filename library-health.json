@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-23T12:18:48Z",
+ "changedAt": "2026-12-23T21:57:55Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 40,
+  "deadItems": 42,
   "deadEpisodes": 3,
-  "pendingItems": 2,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
   "deadShows": 28
  },
@@ -61,6 +61,20 @@
     "FoxKids"
    ],
    "since": "2026-12-03"
+  },
+  "all-in-the-family-s3": {
+   "status": "DARK",
+   "shows": [
+    "AllInTheFamily"
+   ],
+   "since": "2026-12-23"
+  },
+  "all-in-the-family-s4": {
+   "status": "DARK",
+   "shows": [
+    "AllInTheFamily"
+   ],
+   "since": "2026-12-23"
   },
   "animaniacs-1993-1998-movie_202601": {
    "status": "DARK",
@@ -349,22 +363,7 @@
   }
  },
  "pending": {
-  "items": {
-   "all-in-the-family-s3": {
-    "status": "DARK",
-    "shows": [
-     "AllInTheFamily"
-    ],
-    "firstSeen": "2026-12-23T12:18:48Z"
-   },
-   "all-in-the-family-s4": {
-    "status": "DARK",
-    "shows": [
-     "AllInTheFamily"
-    ],
-    "firstSeen": "2026-12-23T12:18:48Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
