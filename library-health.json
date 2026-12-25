@@ -1,14 +1,14 @@
 {
  "version": 1,
- "changedAt": "2026-12-25T12:12:26Z",
+ "changedAt": "2026-12-25T21:59:01Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 42,
+  "deadItems": 43,
   "deadEpisodes": 3,
-  "pendingItems": 1,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
-  "deadShows": 28
+  "deadShows": 29
  },
  "deadShows": [
   "Animaniacs",
@@ -32,6 +32,7 @@
   "MonsterRancher",
   "NightCourt",
   "OBrotherWhereArtThou",
+  "PeabodysImprobableHistory",
   "ReservoirDogs",
   "SuperFriends",
   "TeenageMutantNinjaTurtles",
@@ -209,6 +210,13 @@
    ],
    "since": "2026-12-16"
   },
+  "peabody-complete-720-540": {
+   "status": "DARK",
+   "shows": [
+    "PeabodysImprobableHistory"
+   ],
+   "since": "2026-12-25"
+  },
   "power-rangers-turbo_20220925": {
    "status": "DARK",
    "shows": [
@@ -363,15 +371,7 @@
   }
  },
  "pending": {
-  "items": {
-   "peabody-complete-720-540": {
-    "status": "DARK",
-    "shows": [
-     "PeabodysImprobableHistory"
-    ],
-    "firstSeen": "2026-12-25T12:12:26Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
