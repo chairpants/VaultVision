@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-29T01:07:27Z",
+ "changedAt": "2026-12-29T13:32:02Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
-  "deadItems": 43,
+  "deadItems": 45,
   "deadEpisodes": 3,
-  "pendingItems": 2,
+  "pendingItems": 0,
   "pendingEpisodes": 0,
   "deadShows": 29
  },
@@ -42,6 +42,13 @@
   "WhatILikeAboutYou"
  ],
  "deadItems": {
+  "16-snick-04-23-94-ferguson": {
+   "status": "DARK",
+   "shows": [
+    "SNICK"
+   ],
+   "since": "2026-12-29"
+  },
   "Jem_and_the_Holograms": {
    "status": "DARK",
    "shows": [
@@ -252,6 +259,13 @@
    ],
    "since": "2026-12-09"
   },
+  "snick-04-09-94-pete-pete": {
+   "status": "DARK",
+   "shows": [
+    "SNICK"
+   ],
+   "since": "2026-12-29"
+  },
   "spongebob-squarepants_20250716": {
    "status": "DARK",
    "shows": [
@@ -371,22 +385,7 @@
   }
  },
  "pending": {
-  "items": {
-   "16-snick-04-23-94-ferguson": {
-    "status": "DARK",
-    "shows": [
-     "SNICK"
-    ],
-    "firstSeen": "2026-12-29T01:07:27Z"
-   },
-   "snick-04-09-94-pete-pete": {
-    "status": "DARK",
-    "shows": [
-     "SNICK"
-    ],
-    "firstSeen": "2026-12-29T01:07:27Z"
-   }
-  },
+  "items": {},
   "episodes": {}
  }
 }
