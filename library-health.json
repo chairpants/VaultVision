@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-27T21:29:23Z",
+ "changedAt": "2026-12-29T01:07:27Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 43,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 2,
   "pendingEpisodes": 0,
   "deadShows": 29
  },
@@ -371,7 +371,22 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "16-snick-04-23-94-ferguson": {
+    "status": "DARK",
+    "shows": [
+     "SNICK"
+    ],
+    "firstSeen": "2026-12-29T01:07:27Z"
+   },
+   "snick-04-09-94-pete-pete": {
+    "status": "DARK",
+    "shows": [
+     "SNICK"
+    ],
+    "firstSeen": "2026-12-29T01:07:27Z"
+   }
+  },
   "episodes": {}
  }
 }
