@@ -1,12 +1,12 @@
 {
  "version": 1,
- "changedAt": "2026-12-31T13:05:26Z",
+ "changedAt": "2027-01-01T13:39:51Z",
  "summary": {
   "items": 1548,
   "episodes": 38053,
   "deadItems": 45,
   "deadEpisodes": 3,
-  "pendingItems": 0,
+  "pendingItems": 3,
   "pendingEpisodes": 0,
   "deadShows": 29
  },
@@ -385,7 +385,29 @@
   }
  },
  "pending": {
-  "items": {},
+  "items": {
+   "adventures-in-wonderland-complete-series": {
+    "status": "GONE",
+    "shows": [
+     "AdventuresinWonderland"
+    ],
+    "firstSeen": "2027-01-01T13:39:51Z"
+   },
+   "dragons-lair-complete-series-1984": {
+    "status": "GONE",
+    "shows": [
+     "DragonsLair"
+    ],
+    "firstSeen": "2027-01-01T13:39:51Z"
+   },
+   "usa-up-all-night-wild-malibu-weekend": {
+    "status": "GONE",
+    "shows": [
+     "USAUpAllNight"
+    ],
+    "firstSeen": "2027-01-01T13:39:51Z"
+   }
+  },
   "episodes": {}
  }
 }
